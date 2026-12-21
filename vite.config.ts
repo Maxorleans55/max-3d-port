@@ -3,8 +3,8 @@ import vue from "@vitejs/plugin-vue";
 import glsl from "vite-plugin-glsl";
 
 export default defineConfig({
-  // Adicione esta linha, o valor deve ser o nome do seu repositório GitHub
-  base: '/landingpage-portfolio/',
+  // GitHub Pages serves from /<repo>/, Vercel serves from the root.
+  base: process.env.VERCEL ? '/' : '/landingpage-portfolio/',
 
   plugins: [
     vue(),
